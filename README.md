@@ -4,7 +4,7 @@
 
 Examples for the [okdata](https://okdata.online/?src=gh-meta-ads) Meta Ad Library API: search the ads running on Facebook, Instagram and Messenger by keyword, or list every ad one brand runs, with one API key. No Facebook login, no cookies and no browser.
 
-[Sign up free ($0.10 of free credit)](https://okdata.online/signup/?src=gh-meta-ads) · [All Meta endpoints](https://okdata.online/apis/meta/?src=gh-meta-ads) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-meta-ads)
+[Sign up free ($0.20 of free credit)](https://okdata.online/signup/?src=gh-meta-ads) · [All Meta endpoints](https://okdata.online/apis/meta/?src=gh-meta-ads) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-meta-ads)
 
 ## Endpoints
 
@@ -49,7 +49,7 @@ Then ask in plain words, for example "what ads is Stanley 1913 running on Instag
 
 **Meta 广告库 API · Facebook / Instagram 广告搜索 · 竞品广告监控 · 广告素材、落地页与投放时间。**
 
-okdata 的 Meta 广告库接口示例：按关键词搜 Facebook、Instagram、Messenger 上在投的广告，或列出某个品牌主页的全部广告，一个 API Key 调用，不用登录 Facebook、不用 Cookie。适合出海和跨境卖家看竞品素材。中文文档：https://okdata.online/zh/apis/meta/?src=gh-meta-ads · 注册送 $0.10 试用额度：https://okdata.online/zh/signup/?src=gh-meta-ads
+okdata 的 Meta 广告库接口示例：按关键词搜 Facebook、Instagram、Messenger 上在投的广告，或列出某个品牌主页的全部广告，一个 API Key 调用，不用登录 Facebook、不用 Cookie。适合出海和跨境卖家看竞品素材。中文文档：https://okdata.online/zh/apis/meta/?src=gh-meta-ads · 新 key 自带 $0.20 试用额度：https://okdata.online/zh/signup/?src=gh-meta-ads
 
 ## License
 
