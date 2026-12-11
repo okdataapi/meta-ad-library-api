@@ -10,9 +10,9 @@ Examples for the [okdata](https://okdata.online/?src=gh-meta-ads) Meta Ad Librar
 
 | Endpoint | What it returns | Price | Path |
 |---|---|---|---|
-| [Ad Library search](https://okdata.online/apis/meta/ads/search/?src=gh-meta-ads) | Ads matching keywords: advertiser, headline, copy, images and videos, landing page, call to action, platforms, first and last shown dates. Filter by country, active or stopped, image or video. | $0.004 a call | `GET /v1/meta/ads/search` |
-| [Advertiser ads](https://okdata.online/apis/meta/advertisers/ads/list/?src=gh-meta-ads) | The ads one Facebook page runs, by page ID or name. | $0.004 a call | `GET /v1/meta/advertisers/ads/list` |
-| [Ad detail](https://okdata.online/apis/meta/ads/get/?src=gh-meta-ads) | One ad by its Ad Library ID. | $0.004 a call | `GET /v1/meta/ads/get` |
+| [Ad Library search](https://okdata.online/apis/meta/ads/search/?src=gh-meta-ads) | Ads matching keywords: advertiser, headline, copy, images and videos, landing page, call to action, platforms, first and last shown dates. Filter by country, active or stopped, image or video. | $0.005 a call | `GET /v1/meta/ads/search` |
+| [Advertiser ads](https://okdata.online/apis/meta/advertisers/ads/list/?src=gh-meta-ads) | The ads one Facebook page runs, by page ID or name. | $0.005 a call | `GET /v1/meta/advertisers/ads/list` |
+| [Ad detail](https://okdata.online/apis/meta/ads/get/?src=gh-meta-ads) | One ad by its Ad Library ID. | $0.005 a call | `GET /v1/meta/ads/get` |
 
 ## Quick start
 
